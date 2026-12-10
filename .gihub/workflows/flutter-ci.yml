@@ -1,0 +1,10 @@
+name: Flutter CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+    contents: read
+jobs:
+    flutter-ci:
+      runs-on: ubuntu-latest
+      timeout-minutes: 25
+      steps:
+        - uses: actions/checkout@v6
